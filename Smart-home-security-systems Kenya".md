@@ -1,0 +1,2 @@
+# [Smart home security systems Kenya](https://www.uss-ea.com/smart-home-security-systems)
+The amount of burglary and theft cases uncovered is exponentially growing every year. It is a bothering truth to families who routinely need to leave their home and assets. Customary systems like using a gatekeeper, setting up divider around your home or despite presenting CCTV cameras are being maintained a strategic distance from by cutting edge robbery strategies.
